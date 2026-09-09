@@ -2,7 +2,7 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=28&center=true&vCenter=true&width=600&height=70&duration=5000&lines=Hi+there!+👋;My+name+is+Myriam+Rivera+😊" />
 </h1>
 
-Service Designer and Frontend Developer with a behavioral research background. I combine Behavioral Design, Human-Centered Design, and technology to build products and services that work across physical and digital touchpoints.
+I'm a Frontend Developer who combines Behavioral Design, Human-Centered Design, and technology to build products and services that work across digital touchpoints.
 
 <br/>
 <br/>
