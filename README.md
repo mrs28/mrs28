@@ -2,7 +2,7 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=28&center=true&vCenter=true&width=600&height=70&duration=5000&lines=Hi+there!+👋;My+name+is+Myriam+😊" />
 </h1>
 
-I’m a Frontend Developer who enjoys understanding and researching human needs, motivations, and behavior. I combine technology, product thinking, and Behavioral Design to build accessible and responsive web experiences.
+I’m a UX Engineer working at the intersection of human behavior, design, and frontend engineering. I start by understanding business goals and how people actually behave, then turn those insights into product decisions, user flows, and accessible components, prototyped in React and Next.js.
 
 <br/>
 <br/>
@@ -10,12 +10,7 @@ I’m a Frontend Developer who enjoys understanding and researching human needs,
   <a href="https://www.linkedin.com/in/myriam-rivera-front-end/?locale=en_US" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://devpost.com/mrs28?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav" target="_blank" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" />
-  </a>
-  <a href="./" target="_blank" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
-  </a>
+
   <a href="https://github.com/MyriamLab" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/Laboratoria-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
