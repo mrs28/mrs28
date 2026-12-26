@@ -12,7 +12,7 @@ I’m a UX Engineer working at the intersection of human behavior, design, and f
   </a>
 
   <a href="https://github.com/MyriamLab" target="_blank" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Laboratoria-100000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/MyriamLab-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
 
